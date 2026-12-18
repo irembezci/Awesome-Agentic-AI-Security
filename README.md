@@ -230,3 +230,11 @@ Use the following tags consistently when maintaining the repository:
 - `Foundational`
 
 Avoid adding generic agent frameworks or architecture papers to the security sections unless they provide a concrete threat model, attack, defense, or evaluation method. Where the same paper is relevant to more than one topic, cross-list it and keep its bibliographic metadata consistent.
+
+## License
+
+This repository is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+Third-party papers, tools, datasets, and other resources
+remain subject to their respective licenses and copyrights.
